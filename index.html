@@ -48,7 +48,6 @@
     --grid: #2a2930;
     --shadow: 0 1px 2px rgba(0,0,0,.3), 0 6px 20px -12px rgba(0,0,0,.5);
   }
-
   * { box-sizing: border-box; }
   body {
     margin: 0; background: var(--bg); color: var(--ink);
@@ -57,9 +56,7 @@
   }
   .num { font-family: "IBM Plex Mono", "IBM Plex Sans KR", monospace; font-variant-numeric: tabular-nums; }
   a { color: inherit; }
-
   .wrap { max-width: 1240px; margin: 0 auto; padding: 20px 24px 64px; display: grid; gap: 20px; }
-
   /* ---- Top bar ---- */
   .topbar { display: flex; align-items: flex-end; justify-content: space-between; gap: 16px; flex-wrap: wrap; padding-bottom: 14px; border-bottom: 2px solid var(--ink); }
   .brand { display: flex; align-items: center; gap: 12px; }
@@ -69,7 +66,6 @@
   .meta { display: flex; gap: 18px; align-items: center; font-size: 12.5px; color: var(--ink-2); flex-wrap: wrap; }
   .meta b { color: var(--ink); font-weight: 600; }
   .mock { display: inline-flex; align-items: center; gap: 6px; padding: 4px 10px; border-radius: 999px; background: var(--accent-soft); color: var(--accent); font-weight: 600; font-size: 12px; letter-spacing: .02em; }
-
   /* ---- Cards ---- */
   .wrap > *, .row-2 > *, .row-3 > * { min-width: 0; }
   .card { min-width: 0; background: var(--surface); border: 1px solid var(--line); border-radius: 10px; box-shadow: var(--shadow); }
@@ -78,14 +74,12 @@
   .card-h .hint { font-size: 12px; color: var(--ink-3); }
   .card-b { padding: 12px 18px 16px; }
   .eyebrow { font-size: 11px; font-weight: 600; letter-spacing: .08em; text-transform: uppercase; color: var(--ink-3); }
-
   /* data status chips */
   .chip { display: inline-block; font-size: 10.5px; font-weight: 600; letter-spacing: .04em; padding: 1px 6px; border-radius: 4px; border: 1px solid var(--line-2); color: var(--ink-2); vertical-align: middle; }
   .chip.dart { border-color: var(--ok); color: var(--ok); }
   .chip.ref { border-color: var(--warn); color: var(--warn); }
   .chip.ex { border-style: dashed; color: var(--ink-3); }
   .chip.na { border-color: var(--crit); color: var(--crit); }
-
   /* ---- Ticker row ---- */
   .tickers { display: grid; grid-template-columns: repeat(4, minmax(0,1fr)); gap: 12px; }
   .tk { padding: 14px 16px 12px; display: grid; gap: 6px; position: relative; overflow: hidden; }
@@ -105,11 +99,9 @@
   .tk .foot b { color: var(--ink-2); font-weight: 500; }
   .tk.holding { border-color: var(--ink); }
   .tk.holding::before { content: ""; position: absolute; left: 0; top: 0; bottom: 0; width: 3px; background: var(--accent); }
-
   /* ---- Layout grids ---- */
   .row-2 { display: grid; grid-template-columns: 1.55fr 1fr; gap: 20px; }
   .row-3 { display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 20px; }
-
   /* ---- Today's line ---- */
   .today { padding: 18px 20px; display: grid; grid-template-columns: auto 1fr; gap: 16px; align-items: start; background: linear-gradient(180deg, var(--surface), var(--surface-2)); }
   .today .day { text-align: center; padding: 6px 10px; border-right: 1px solid var(--line); min-width: 72px; }
@@ -123,7 +115,6 @@
   .react { display: inline-flex; gap: 6px; }
   .react button { font: inherit; font-size: 12px; padding: 3px 9px; border-radius: 999px; border: 1px solid var(--line-2); background: var(--surface); color: var(--ink-2); cursor: pointer; }
   .react button:hover, .react button:focus-visible { border-color: var(--ink); color: var(--ink); outline: none; }
-
   /* ---- Story (news + board) ---- */
   .story { padding: 18px 20px; display: grid; gap: 12px; align-content: start; }
   .story .lead { font-size: 17px; font-weight: 600; line-height: 1.45; letter-spacing: -.01em; text-wrap: balance; margin: 0; }
@@ -146,7 +137,6 @@
   .q .who { font-size: 11.5px; color: var(--ink-3); display: flex; justify-content: space-between; gap: 8px; }
   .q .who b { color: var(--ink-2); font-weight: 500; }
   .q .txt { color: var(--ink); line-height: 1.45; }
-
   /* ---- Disclosure tabs ---- */
   .tabs { display: flex; flex-wrap: wrap; gap: 4px; padding: 10px 18px 0; border-bottom: 1px solid var(--line); }
   .tabs button { font: inherit; font-size: 12.5px; font-weight: 600; padding: 7px 12px; border: 0; background: transparent; color: var(--ink-3); cursor: pointer; border-bottom: 2px solid transparent; margin-bottom: -1px; display: flex; align-items: center; gap: 7px; }
@@ -164,7 +154,6 @@
   .disc .x { font-size: 12.5px; color: var(--ink-2); margin-top: 2px; }
   .disc .k { font-size: 11px; font-weight: 600; padding: 2px 7px; border-radius: 4px; background: var(--surface-2); border: 1px solid var(--line); color: var(--ink-2); white-space: nowrap; }
   .disc .k.major { color: var(--accent); border-color: var(--accent); background: var(--accent-soft); }
-
   /* ---- Board sentiment ---- */
   .board { display: grid; gap: 14px; }
   .bd { display: grid; grid-template-columns: 118px 1fr; gap: 12px; align-items: start; }
@@ -180,7 +169,6 @@
   .bd .top { margin-top: 6px; font-size: 12.5px; color: var(--ink-2); line-height: 1.4; }
   .bd .top b { font-weight: 500; color: var(--ink); }
   .warnbox { margin-top: 12px; font-size: 11.5px; color: var(--ink-3); padding: 8px 10px; border: 1px dashed var(--line-2); border-radius: 6px; }
-
   /* ---- Market vars ---- */
   .mvg { padding: 10px 0 8px; border-bottom: 1px dashed var(--line); }
   .mvg:last-child { border-bottom: 0; }
@@ -198,7 +186,6 @@
   .rrow small { color: var(--ink-3); }
   a.rlink { text-decoration: none; border-radius: 6px; }
   a.rlink:hover { background: var(--surface-2); text-decoration: underline; }
-
   /* ---- Results table ---- */
   .tbl-wrap { overflow-x: auto; }
   table.res { width: 100%; border-collapse: collapse; font-size: 13px; min-width: 720px; }
@@ -217,13 +204,10 @@
   .bar .zero { position: absolute; top: -3px; bottom: -3px; width: 1px; background: var(--line-2); }
   .bar .fill { position: absolute; top: 2px; height: 10px; border-radius: 0 3px 3px 0; }
   .bar .fill.negf { border-radius: 3px 0 0 3px; }
-
   table.res tr.sub td { background: var(--surface-2); }
   table.res tr.sub td:first-child { font-weight: 400; color: var(--ink-2); padding-left: 26px; }
   table.res td .yoy { font-size: 11.5px; font-weight: 600; margin-left: 5px; }
   table.res td.note { font-size: 12px; color: var(--ink-2); white-space: normal; min-width: 220px; max-width: 360px; text-align: left; font-weight: 400; }
-
-
   /* ---- Value block ---- */
   .kv { display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px; }
   .kv .it { padding: 10px 12px; border: 1px solid var(--line); border-radius: 8px; background: var(--surface-2); }
@@ -232,7 +216,6 @@
   .kv .v small { font-size: 12px; color: var(--ink-3); font-weight: 500; margin-left: 3px; }
   .kv .n { font-size: 11.5px; color: var(--ink-2); margin-top: 2px; }
   .nav-note { margin-top: 12px; font-size: 12.5px; color: var(--ink-2); padding: 10px 12px; border-left: 3px solid var(--line-2); background: var(--surface-2); border-radius: 0 6px 6px 0; }
-
   /* ---- Calendar ---- */
   .cal { display: grid; gap: 0; }
   .cal .ev { display: grid; grid-template-columns: 54px 1fr auto; gap: 10px; align-items: center; padding: 9px 0; border-bottom: 1px solid var(--line); }
@@ -243,19 +226,16 @@
   .cal .t small { display: block; color: var(--ink-3); font-size: 11.5px; }
   .cal .dday { font-size: 11.5px; font-weight: 600; color: var(--ink-2); padding: 2px 7px; border-radius: 4px; background: var(--surface-2); border: 1px solid var(--line); }
   .cal .dday.soon { color: var(--accent); border-color: var(--accent); background: var(--accent-soft); }
-
   /* ---- Term of the week ---- */
   .term h3 { margin: 0 0 6px; font-size: 16px; font-weight: 700; letter-spacing: -.01em; }
   .term p { margin: 0 0 8px; color: var(--ink-2); font-size: 13px; max-width: 60ch; }
   .term .ex { padding: 10px 12px; background: var(--surface-2); border: 1px solid var(--line); border-radius: 8px; font-size: 12.5px; }
   .term .ex b { font-weight: 600; }
-
   /* ---- Notes ---- */
   .notes { padding: 16px 20px; border-style: dashed; background: transparent; box-shadow: none; }
   .notes h2 { margin: 0 0 8px; font-size: 13px; }
   .notes ol { margin: 0; padding-left: 18px; color: var(--ink-2); font-size: 12.5px; display: grid; gap: 4px; }
   .notes .leg { display: flex; gap: 14px; flex-wrap: wrap; margin-bottom: 10px; font-size: 12px; color: var(--ink-2); }
-
   /* ---- Board detail view ---- */
   .bd { cursor: pointer; border-radius: 8px; padding: 6px; margin: -6px; transition: background .12s; }
   .bd:hover, .bd:focus-visible { background: var(--surface-2); outline: none; }
@@ -300,18 +280,15 @@
   .post .h a { text-decoration: none; }
   .post .h a:hover { text-decoration: underline; }
   @media (max-width: 760px) { .bv-sum { grid-template-columns: 1fr; } }
-
   .linkchip { font: inherit; font-size: 10.5px; font-weight: 600; letter-spacing: .04em; cursor: pointer; background: var(--surface); }
   .linkchip:hover, .linkchip:focus-visible { border-color: var(--ink); color: var(--ink); border-style: solid; outline: none; }
   .linkline { font: inherit; font-size: 12px; color: var(--ink-3); background: transparent; border: 0; padding: 0; cursor: pointer; display: inline-flex; gap: 4px; align-items: center; }
   .linkline:hover, .linkline:focus-visible { color: var(--ink); outline: none; }
   .post .co { font-size: 11px; font-weight: 600; padding: 1px 7px; border-radius: 4px; border: 1px solid var(--line-2); color: var(--ink-2); display: inline-flex; gap: 5px; align-items: center; }
   .post .co .sw { width: 7px; height: 7px; border-radius: 2px; display: inline-block; }
-
   /* tooltip */
   .tip { position: fixed; pointer-events: none; background: var(--ink); color: var(--surface); font-size: 12px; padding: 5px 8px; border-radius: 5px; opacity: 0; transition: opacity .12s; z-index: 10; white-space: nowrap; }
   .tip.on { opacity: 1; }
-
   @media (max-width: 980px) {
     .tickers { grid-template-columns: repeat(2, 1fr); }
     .macro-row { grid-template-columns: 1fr !important; }
@@ -327,9 +304,7 @@
   }
   @media (prefers-reduced-motion: reduce) { .tip { transition: none; } }
 </style>
-
 <div class="wrap">
-
   <!-- ===== Top bar ===== -->
   <header class="topbar">
     <div class="brand">
@@ -340,16 +315,14 @@
       </div>
     </div>
     <div class="meta">
-      <span><b>2026.12.04 (금)</b> 11:01 갱신 · 코스피 5,666.78(+2.69%)</span>
-      <span>시장 데이터 <b>12/4 11:01 환율 갱신 · 일별 시계열 다음금융</b></span>
+      <span><b>2026.12.04 (금)</b> 12:03 갱신 · 코스피 5,443.69(-1.35%)</span>
+      <span>시장 데이터 <b>12/4 12:03 환율 갱신 · 일별 시계열 다음금융</b></span>
       <span>실적 <b>2026년 3분기 공시 기준</b></span>
       <span class="mock">v2.16</span>
     </div>
   </header>
-
   <!-- ===== Ticker row ===== -->
   <section class="tickers" id="tickers" aria-label="멤버사 주가"></section>
-
   <!-- ===== FX / KOSPI cards ===== -->
   <div style="display:grid;grid-template-columns:1fr 1fr;gap:12px" class="macro-row">
     <article class="card tk" aria-label="원달러 환율">
@@ -362,14 +335,13 @@
     </article>
     <article class="card tk" aria-label="코스피">
       <div class="name"><span><span class="sw" style="display:inline-block;width:8px;height:8px;border-radius:2px;background:var(--s3);margin-right:7px;vertical-align:1px"></span>코스피</span><span class="code">실시간 <span class="chip ref">실제</span></span></div>
-      <div class="price num">5,666.78</div>
-      <div class="chg up num"><span>▲ 148.51</span><span class="pill">+2.69%</span></div>
+      <div class="price num">5,443.69</div>
+      <div class="chg down num"><span>▼ 74.58</span><span class="pill">-1.35%</span></div>
       <div class="spark" data-spark="kospi" style="height:110px"></div>
       <div class="sparkdates"><span>11.4</span><span style="color:var(--line-2)">마우스로 일별 조회</span><span>12.4</span></div>
       <div class="foot"><span>7월 말 급변동 구간 포함 — 멤버사 상대강도 비교 기준</span></div>
     </article>
   </div>
-
   <!-- ===== Today + Market ===== -->
   <div class="row-2">
     <section class="card story" aria-label="오늘의 시장 이야기">
@@ -377,16 +349,12 @@
         <span class="eyebrow">오늘의 시장 이야기 · 뉴스 + 종토방 자동 수집</span>
         <span class="src"><span class="chip ref">뉴스·주가 실제</span></span>
       </div>
-      
-      <div class="src"><span>뉴스: 다음뉴스 검색 최신순 · 12/4 11:09 갱신 · 회사별 최신 3~8건 · 여론은 네이버 종토방 실제</span><span>·</span><button type="button" class="linkline" data-open-board="ALL">여론(네이버 200건) <span class="tag pos">긍정 15%</span> <span class="tag neg">부정 57%</span> <span style="color:var(--ink-3)">· 종토방 의견 보기 ›</span></button></div>
-
+      <div class="src"><span>뉴스: 다음뉴스 검색 최신순 · 12/4 11:09 갱신 · 회사별 최신 3~8건 · 여론은 네이버 종토방 실제</span><span>·</span><button type="button" class="linkline" data-open-board="ALL">여론(네이버 200건) <span class="tag pos">긍정 13%</span> <span class="tag neg">부정 59%</span> <span style="color:var(--ink-3)">· 종토방 의견 보기 ›</span></button></div>
       <div class="tabs" id="ntabs" role="tablist" style="padding:0;border-bottom:1px solid var(--line)"></div>
       <div class="news" id="news" style="border-top:0;max-height:640px;overflow-y:auto;padding-right:6px"></div>
-
     </section>
-
     <section class="card" aria-label="종토방 여론">
-      <div class="card-h"><h2>종토방은 지금 <span class="chip ref">네이버 실제</span></h2><span class="hint">12/4 10:30 수집 · 12/4 11:09 반영 · 감성은 글을 읽고 분류</span></div>
+      <div class="card-h"><h2>종토방은 지금 <span class="chip ref">네이버 실제</span></h2><span class="hint">12/4 11:30 수집 · 12/4 12:03 반영 · 감성은 글을 읽고 분류</span></div>
       <div class="tabs" id="btabs" role="tablist"></div>
       <div class="card-b">
         <div id="bsum" style="margin-bottom:10px"></div>
@@ -395,7 +363,6 @@
       </div>
     </section>
   </div>
-
   <!-- ===== Results ===== -->
   <section class="card" aria-label="3분기 실적">
     <div class="card-h">
@@ -404,7 +371,6 @@
     </div>
     <div class="card-b"><div id="res"></div></div>
   </section>
-
   <!-- ===== Disclosures + Board ===== -->
   <div class="row-2">
     <section class="card" aria-label="멤버사 공시내역">
@@ -412,7 +378,6 @@
       <div class="tabs" id="dtabs" role="tablist"></div>
       <div class="card-b"><div class="disc" id="disc" role="tabpanel"></div></div>
     </section>
-
     <section class="card" aria-label="오늘의 시장 변수">
       <div class="card-h"><h2>우리 회사에 영향을 주는 시장 변수</h2><span class="hint">12/2 기준(WTI·국고채 최신 거래일)</span></div>
       <div class="card-b">
@@ -420,7 +385,6 @@
       </div>
     </section>
   </div>
-
   <!-- ===== Reports: broker + rating agency ===== -->
   <div class="row-2">
     <section class="card" aria-label="증권사 리포트">
@@ -432,26 +396,23 @@
       <div class="card-b"><div id="rating"></div></div>
     </section>
   </div>
-
   <!-- ===== KPI + Value ===== -->
   <div>
     <section class="card" aria-label="SK디스커버리 가치">
-      <div class="card-h"><h2>SK디스커버리, 시장은 어떻게 보나</h2><span class="hint">주가 연동 · 12/4 10:01 기준</span></div>
+      <div class="card-h"><h2>SK디스커버리, 시장은 어떻게 보나</h2><span class="hint">주가 연동 · 12/4 12:03 기준</span></div>
       <div class="card-b">
         <div class="kv">
-          <div class="it"><div class="k">시가총액 <span class="chip ref">실제</span></div><div class="v num">1.14<small>조원</small></div><div class="n">보통주 17,413,751주 × 주가 65,400원</div></div>
-          <div class="it"><div class="k">PBR <span class="chip ref">실제</span></div><div class="v num">0.42<small>배</small></div><div class="n">BPS 157,188원 · 장부가의 약 42%에 거래</div></div>
-          <div class="it"><div class="k">배당수익률 <span class="chip ref">실제</span></div><div class="v num">3.06<small>%</small></div><div class="n">분기배당 500원 · 연 2,000원 기준</div></div>
-          <div class="it"><div class="k">NAV 할인율</div><div class="v num">50<small>%</small></div><div class="n"><span class="chip ex">예시</span> NAV 2.3조 가정 · 지주사 평균 55~65%</div></div>
+          <div class="it"><div class="k">시가총액 <span class="chip ref">실제</span></div><div class="v num">1.13<small>조원</small></div><div class="n">보통주 17,413,751주 × 주가 64,700원</div></div>
+          <div class="it"><div class="k">PBR <span class="chip ref">실제</span></div><div class="v num">0.41<small>배</small></div><div class="n">BPS 157,188원 · 장부가의 약 41%에 거래</div></div>
+          <div class="it"><div class="k">배당수익률 <span class="chip ref">실제</span></div><div class="v num">3.09<small>%</small></div><div class="n">분기배당 500원 · 연 2,000원 기준</div></div>
+          <div class="it"><div class="k">NAV 할인율</div><div class="v num">51<small>%</small></div><div class="n"><span class="chip ex">예시</span> NAV 2.3조 가정 · 지주사 평균 55~65%</div></div>
           <div class="it"><div class="k">신용등급 <span class="chip dart">공시</span></div><div class="v">A+<small>회사채 · CP A2+</small></div><div class="n">한신평·한기평·NICE 3사 동일, 2026.06 정기평정 (반기보고서)</div></div>
-          <div class="it"><div class="k">PER <span class="chip ref">실제</span></div><div class="v num">10.0<small>배</small></div><div class="n">EPS 6,549원 (WiseReport)</div></div>
+          <div class="it"><div class="k">PER <span class="chip ref">실제</span></div><div class="v num">9.9<small>배</small></div><div class="n">EPS 6,549원 (WiseReport)</div></div>
         </div>
         <div class="nav-note">지주사 주가는 보유 자회사 가치(NAV)보다 낮게 거래됩니다. 할인율이 줄어드는 것이 곧 우리 주가가 오르는 길이고, 그 열쇠는 멤버사 실적과 배당입니다.</div>
       </div>
     </section>
-
   </div>
-
   <!-- ===== Term ===== -->
   <div>
     <section class="card term" aria-label="이번 주 재무 용어">
@@ -459,15 +420,13 @@
       <div class="card-b">
         <h3>NAV 할인율 — "지갑 안에 10만원이 있는데 지갑을 4만원에 파는 것"</h3>
         <p>지주사의 순자산가치(NAV)는 보유한 자회사 지분 가치를 다 더하고 빚을 뺀 금액입니다. 주식시장이 그 금액보다 얼마나 싸게 우리 회사를 사고 있는지가 할인율입니다. 이중과세, 지배구조, 자회사 실적 불확실성이 클수록 할인율이 커집니다.</p>
-        <div class="ex"><b>우리 회사 예:</b> 자회사 지분가치와 순차입금을 반영한 NAV가 약 2.3조원이라면, 시총 1.14조원은 약 50% 할인 (예시 수치). 할인율이 10%p만 줄어도 시총은 약 2,300억원 늘어납니다.</div>
+        <div class="ex"><b>우리 회사 예:</b> 자회사 지분가치와 순차입금을 반영한 NAV가 약 2.3조원이라면, 시총 1.13조원은 약 51% 할인 (예시 수치). 할인율이 10%p만 줄어도 시총은 약 2,300억원 늘어납니다.</div>
       </div>
     </section>
-
   </div>
-
   <!-- ===== Mockup notes ===== -->
   <section class="card notes" aria-label="목업 메모">
-    <h2>데이터 수집 현황 (2026.12.04 11:09 갱신)</h2>
+    <h2>데이터 수집 현황 (2026.12.04 12:03 갱신)</h2>
     <div class="leg">
       <span><span class="chip dart">공시</span> DART 접수 건 (링크)</span>
       <span><span class="chip ref">실제</span> 8/28 수집한 시장·보도 데이터</span>
@@ -475,6 +434,7 @@
       <span><span class="chip na">미수집</span> 접근 차단 또는 소스 없음 — 입력 필요</span>
     </div>
     <ol>
+      <li><b>정기 갱신(12/4 12:03, 평일 09:58~16:58 세 번째 회차):</b> PC 헬스체크 정상 — skd_board_log.txt 마지막 "수집 시작" 2026-12-04 11:30:01(약 33분 전)·skd_publish.log 마지막 업로드 2026-12-04 11:05:08(약 58분 전), 양쪽 모두 임계치(90분) 이내로 크롤러·퍼블리셔 정상 가동 확인. <b>가격·거시변수</b> — 4종목 다음금융 실시간가로 갱신(전일 종가 대비, 당일 재갱신) — SKD 65,400원→64,700원(-1.36%→-2.41%)·SKC 41,050원→40,600원(0.00%→-1.10%)·SKG 214,500원→212,500원(-0.92%→-1.85%)·SKB 37,800원→37,600원(-2.33%→-2.84%), 스파크라인·FXDAYS·TDAYS는 당일(12.4) 값 재갱신(신규 추가 아님, 동일 최종가로 덮어쓰기). 코스피는 장중 큰 폭 반락 — 5,666.78(+2.69%)→<b>5,443.69(-1.35%)</b>로 급락 전환(KOSPI_S 당일 값 재갱신), 원/달러는 188회차(11:59) 매매기준율 기준 1,317.40원(-0.27%)으로 변동 없음 — WTI·국고채 3년은 각각 12/3 종가(84.36달러·3.766%) 그대로 유지(신규 거래일 미게시), 사우디 CP·나프타 경과일수는 당일 재확인이라 변동 없음(92일·85일 유지). 가격 전종목 하락 반영해 재계산 — <b>SKD 1.14조→1.13조·3.06%→3.09%(PBR 0.42→0.41배·PER 10.0→9.9배·NAV할인율 50%→51%)</b>, <b>SKC 7,101억→7,023억</b>(2.27%→2.29%), <b>SKG 1.99조→1.97조</b>(4.20%→4.24%), <b>SKB 2.97조→2.95조</b>(배당없음 유지). <b>증권사·신용평가</b> — 12시대 회차라 규칙상 스킵(오늘 09시대 회차 값 유지). <b>최근 뉴스 점검(12:01):</b> SK디스커버리·SK케미칼·SK가스·SK바이오사이언스·SK플라즈마 모두 신규 없음(SK디스커버리·SK가스는 브레이크뉴스의 "ESG 우수기업 '우수'/최우수 선정" 재보도가 기존 12/2~12/3 편입 사안과 동일 사안 중복이라 제외, 전 매체 공통으로 "최태원 장녀 최윤정 SK 수펙스 합류" 그룹 전종목 임원인사 열거식 기사 다수 신규 노출됐으나 모두 제외, SK케미칼은 청년의사·메디팜스투데이의 급여재평가 후속 보도가 기존 12/4 데일리팜 보도와 동일 사안이라 제외, SK바이오사이언스는 블로터의 "SK바사, BD·재무 책임자 동반 발탁" 분석 기사가 기존 12/3 머니투데이 인사 보도와 동일 사안(윤현준·배진우 부사장 승진)이라 제외, 라포르시안·EBN산업경제·메디파나뉴스·동아일보 등의 "라이트·게이츠재단 국제보건 협력" 재보도도 기존 12/4 뉴시스 편입분과 동일해 제외, 녹색경제의 제약업체 매출 순위 열거식 기사도 제외, SK플라즈마는 "플라즈마" 키워드로 매칭된 반도체 장비업체(브이엠·테스·원익IPS) 기사는 오매칭이라 제외). <b>공시</b> — DART 오늘의 공시 실시간 피드 확인(12:02 기준, 전체 82건 중 상단 노출분) — 5개사 매칭 없음, 신규 없음. 12시대 회차라 5-1 DART 일일 전사 재동기화 단계는 규칙상 스킵(다음 09시대 회차에서 재시도 필요). <b>종토방</b> — skd_board.json(generated_at 2026-12-04T11:30:01)이 직전 반영 수집시각(12/4 10:30)보다 새로워 4개사 재확인: <b>SK디스커버리는 15건 구성까지 직전 회차 기록과 완전 동일</b>(신규 진입·퇴장 없음, "정말 재미없는 주식"·"꼬롬한데."·"현대 삼성배당금보니" 등 기존 게시글 공감수만 일부 갱신) · <b>SK케미칼도 15건 구성 동일</b>(신규 진입·퇴장 없음, "저평가 이건 완전 ㅇㅇ" 비공감수만 0→2 갱신) · <b>SK가스는 신규 1건 진입</b>("자사주 매수 중지해야 오른다" 10:39 — 자사주를 1천주씩 나눠 매수하는 방식을 비판하며 담당자 교체를 요구하는 비판 게시글이라 재분류 neg, 크롤러 자체 분류는 pos였음), 최고령 1건("공개매수후 상폐 갑시다" pos·공감2) 퇴장 — <b>구성 비율 긍정7%→0%·부정93%→100%로 악화</b>(마지막 남은 긍정 글이 퇴장), 최다 공감 "자사주 진짜 아래호가에 걸었나요"(공감5) 단독 1위 유지 · <b>SK바이오사이언스는 신규 4건 진입</b>("회사가 이래도" 11:26(성과급 비꼬는 불만, neg)·"반도체 수급 말하는애들은 개그맨이노~~" 11:20(주가 부진을 반도체 탓하는 이들을 조롱하는 냉소적 글이라 재분류 neg, 크롤러 자체 분류는 pos였음)·"진짜" 11:09(욕도 아깝다는 불만, 재분류 neg, 크롤러 자체 분류는 neu였음)·"코스피가 2.5%오르는데 하락종목이 2배가까이 많음" 10:45(증시 구조 냉소, neg)), 최고령 4건("나가라는 안재용은 안나가고..." 공감10·"비젼없는 바사" 공감11·"태원이가 포기한 기업~~" 공감15·"대한민국 망해라 나만 죽기 싫다" 공감7, 모두 neg) 퇴장 — <b>구성 비율 변동 없음</b>(긍정0%·부정80%, neg 4건 퇴장·neg 4건 신규 진입으로 상쇄), 역대 최다 공감이던 "태원이가 포기한 기업~~"(공감15)이 최신 15건 밖으로 밀려나면서 <b>최다 공감이 "쓰레기 언제 십만원 가냐,"(공감3)로 교체</b>. 상단 '여론(네이버 200건)' 배지는 4개사 단순평균 기준 <b>긍정 15%→13%로 악화·부정 57%→59%로 악화</b>(SK가스 긍정 소멸이 주 요인). 종토방 수집시각 힌트를 12/4 11:30으로 갱신.</li>
       <li><b>정기 갱신(12/4 11:09, 평일 09:58~16:58 두 번째 회차):</b> PC 헬스체크 정상 — skd_board_log.txt 마지막 "수집 시작" 2026-12-04 10:30:02(약 39분 전)·skd_publish.log 마지막 업로드 2026-12-04 11:05:08(약 4분 전), 양쪽 모두 임계치(90분) 이내로 크롤러·퍼블리셔 정상 가동 확인. <b>가격·거시변수</b> — 4종목 다음금융 실시간가로 갱신(전일 종가 대비, 당일 재갱신) — SKD 65,000원→65,400원(-1.96%→-1.36%)·SKC 41,000원→41,050원(-0.12%→0.00%)·SKG 216,000원→214,500원(-0.23%→-0.92%)·SKB 37,900원→37,800원(-2.07%→-2.33%), 스파크라인·FXDAYS·TDAYS·KOSPI_S는 당일(12.4) 값 재갱신(신규 추가 아님, 동일 최종가로 덮어쓰기). 코스피는 5,655.27→5,666.78(+2.48%→+2.69%)로 추가 상승, 원/달러는 124회차(10:58) 매매기준율 기준 1,315.40→1,317.40원(-0.42%→-0.27%)으로 반등 — WTI·국고채 3년은 각각 12/3 종가(84.36달러·3.766%) 그대로 유지(신규 거래일 미게시), 사우디 CP·나프타 경과일수는 당일 재확인이라 변동 없음(92일·85일 유지). 가격 변동 반영해 재계산 — <b>SKD 1.13조→1.14조·3.08%→3.06%(PBR 0.41→0.42배·PER 9.9→10.0배·NAV할인율 51%→50%)</b>, <b>SKC 7,092억→7,101억</b>(2.27% 유지), <b>SKG 2.00조→1.99조</b>(4.17%→4.20%), <b>SKB 2.97조 유지</b>(배당없음 유지). <b>증권사·신용평가</b> — 11시대 회차라 규칙상 스킵(오늘 09시대 회차 값 유지). <b>최근 뉴스 점검(11:09):</b> SK디스커버리는 신규 없음(브레이크뉴스 외 다수 매체의 "한국ESG기준원 ESG 우수기업 '우수' 선정" 재보도는 기존 12/2 에너지경제 보도와 동일 사안 중복이라 제외, 더퍼블릭·조선일보·동아일보·매일일보 등의 "최태원 장녀 최윤정 SK 수펙스 합류" 그룹 전종목 임원인사 열거식 기사도 제외) · <b>SK케미칼 1건 신규 반영</b>(데일리팜 "1900억 급여재평가 희비...은행엽 단일제·도베실산 웃었다" — 급여재평가 결과 은행엽엑스 단일제가 생존 판정을 받아 SK케미칼 기넥신에프 3분기 처방액이 289억원(전년比 21%↑)을 기록, 12/3 히트뉴스가 전망했던 단일제·복합제 희비의 결론을 확인한 후속 보도), 최고령 1건(11/25 뉴스1 "뇌졸중 재발 예방..." 병용요법 권고 기사) 제외해 최신 8건 유지 · <b>SK가스 1건 신규 반영</b>(수산신문 "울산항만공사, 항만위원 임명으로 전문성 강화" — 고우상 SK가스 기술 인프라본부장이 외부 항만위원으로 위촉된 대외활동성 인사, 경영 직결성은 낮음, 브레이크뉴스의 ESG 우수기업 재보도·비즈월드의 행복두끼 협약 재보도·이넷뉴스의 가스유틸리티 브랜드평판 순위 열거식 기사·뉴스티앤티의 59개 종목 자사주매수 열거식 공시 기사는 모두 제외), 최고령 1건(11/24 더구루 "송경열 사장 방글라데시 행" 기사) 제외해 최신 8건 유지 · <b>SK바이오사이언스 1건 신규 반영</b>(뉴시스 "라이트·게이츠재단 '한국기업과 국제보건 논의'" — SK바이오사이언스가 LG화학·유바이오로직스·바이오니아 등과 함께 국내 제약·바이오 8개사 중 하나로 국제보건 협력 간담회에 참석, 동일 의대 신설 보도 재보도·화학/가스 업종 브랜드평판 열거식 기사·SK바이오팜 오파칼림 기사(사명 오매칭)·최윤정 그룹 경영 보폭 기사는 모두 제외), 최고령 1건(11/27 핀포인트뉴스 "겨울 감염병 공포..." 기사) 제외해 최신 8건 유지 · SK플라즈마는 신규 없음("플라즈마" 키워드로 매칭된 반도체 장비업체(브이엠·테스·원익IPS) 기사는 오매칭이라 제외, 임진우 QU실장 선임·ADC 항암 신약 美 임상 IND 제출 관련 기사는 모두 기존 반영 사안의 재보도라 제외). <b>공시</b> — DART 오늘의 공시 실시간 피드 확인(11:05 기준, 전체 64건 중 상단 노출분) — 5개사 매칭 없음, 신규 없음. 11시대 회차라 5-1 DART 일일 전사 재동기화 단계는 규칙상 스킵(직전 09시대 회차도 시간 관계상 건너뛴 바 있어, 다음 09시대 회차에서 반드시 재시도 필요). <b>종토방</b> — skd_board.json(generated_at 2026-12-04T10:30:02)이 직전 반영 수집시각(12/4 09:30)보다 새로워 4개사 재확인: <b>SK디스커버리는 15건 구성·공감수까지 직전 회차 기록과 완전 동일</b>(신규 진입·퇴장 없음) · <b>SK케미칼도 15건 구성·공감수까지 직전 회차 기록과 완전 동일</b>(신규 진입·퇴장 없음) · <b>SK가스는 신규 4건 진입</b>("상폐해야지" 10:26·"코스피 1000,p 오를동안" 10:22·"욕도아까운 레기회사" 10:01·"아 힘들다" 09:54 — 전부 자사주 매입과 주가 부진에 대한 불만·조롱·한탄 게시글이라 neg 분류), 최고령 4건("저pbr주상폐해야겠네..." neg·공감3·"프로그램 이렇게 누르게 되어있나요" neg·공감4·"프로그램은 오늘도" neg·공감1·"이렇게할거면" neg·공감3) 퇴장 — <b>구성 비율 변동 없음</b>(긍정7%·부정93%, neg 4건 퇴장·neg 4건 신규 진입으로 상쇄), 다만 종전 공동 1위였던 "프로그램 이렇게 누르게 되어있나요"(공감4)가 퇴장하고 "자사주 진짜 아래호가에 걸었나요"는 공감4→5로 갱신되며 <b>단독 1위로 전환</b> · <b>SK바이오사이언스는 신규 7건 진입</b>("주가 넘 하네" 10:28·"얘네들은 내가 3만원깬다는말이" 10:13(공매도 세력의 조롱성 글이라 neg)·"바이오팜이 삼바 잡는다" 07:47(최윤정 인사 소식 단순 전재라 neu)·"일주일째 반도치 폭등=바사떡락" 07:39·"ㅆㄹㄱㅎㅅ" 22:02(식별 불가 수준의 짧은 글이라 neu)·"몇원에들매달려 잇나요" 18:58·"바이오 사이언스 같은 소리하네" 17:14), 최고령 7건 퇴장 — 이 중 "인사 발표 났네요"(15:45)·"도둑놈들은 감빵가는데"(14:45)·"겆저리를 확 담궈버리까 보다"(12:34) 3건은 최근 50건 전체 재조회에도 미검색돼 네이버 원글 삭제로 추정, 나머지 4건("이제는 인정할랍니다" 공감19·"자 난 이제"·"ㅋㅋㅋㅋㅋㅋsk바팜이랑"·"시간이 걸려도")은 단순 날짜 경과로 퇴장 — <b>구성 비율 긍정7%→0%·부정87%→80%로 변동</b>(유일한 긍정 글이던 "시간이 걸려도"가 퇴장하며 긍정이 소멸, 다수의 neu 신규 진입이 부정 비중을 일부 희석), 역대 최다 공감이던 "이제는 인정할랍니다"(공감14→19로 계속 증가 중이었으나)가 최신 15건 창 밖으로 밀려나면서 <b>최다 공감이 "태원이가 포기한 기업~~"(공감15)으로 교체</b>. 상단 '여론(네이버 200건)' 배지는 4개사 단순평균 기준 <b>긍정 17%→15%로 악화·부정 59%→57%로 개선</b>(SK바이오사이언스 긍정 소멸이 악화 요인, SK케미칼·SK가스 변동 없음이 상쇄). 종토방 수집시각 힌트를 12/4 10:30으로 갱신.</li>
       <li><b>정기 갱신(12/4 10:01, 평일 09:58~16:58 첫 회차):</b> PC 헬스체크 정상 — skd_board_log.txt 마지막 "수집 시작" 2026-12-04 09:30:02(약 31분 전)·skd_publish.log 마지막 업로드 2026-12-04 09:05:07(약 56분 전), 양쪽 모두 임계치(90분) 이내로 크롤러·퍼블리셔 정상 가동 확인. <b>가격·거시변수</b> — 4종목 다음금융 실시간가로 갱신(전일 종가 대비, 신규 거래일) — SKD 66,300원→65,000원(+1.53%→-1.96%)·SKC 41,050원→41,000원(+0.24%→-0.12%)·SKG 216,500원→216,000원(+0.93%→-0.23%)·SKB 38,700원→37,900원(-0.77%→-2.07%), 스파크라인·FXDAYS·TDAYS·KOSPI_S 모두 신규 거래일(12.4) 추가하고 가장 오래된 값(11.3) 제거. 코스피는 5,518.27→5,655.27(+3.17%→+2.48%)로 추가 급등, 원/달러는 70회차(09:59) 매매기준율 기준 1,322.60→1,315.40원(-0.37%→-0.42%)으로 추가 하락 — WTI는 12/3 종가 84.36달러(-3.02%, 전일 86.99)로 하락 전환, 국고채 3년은 12/3 종가 3.766%(+2.7bp, 전일 3.739%)로 상승, 둘 다 신규 거래일 추가·최고령 값 제거. 사우디 CP·나프타는 경과일수만 92일·85일로 갱신(원자료 갱신 없음). 가격 전종목 하락 반영해 재계산 — <b>SKD 1.15조→1.13조·3.02%→3.08%(PBR 0.42→0.41배·PER 10.1→9.9배·NAV할인율 50%→51%)</b>, <b>SKC 7,101억→7,092억</b>(2.27% 유지), <b>SKG 2.01조→2.00조</b>(4.16%→4.17%), <b>SKB 3.04조→2.97조</b>(배당없음 유지). <b>증권사·신용평가</b> — 09시대 첫 회차로 재확인: WiseReport(comp.wisereport.co.kr)는 이번에도 브라우저 접근이 차단되어 컨센서스 갱신 실패(기존 값 11/4 확인 유지) · 한국신용평가는 3사(SK디스커버리 A+/안정적·2026.06.29, SK케미칼 A+/안정적·2026.04.29, SK가스 AA-/안정적·2026.06.23) 모두 등급·Outlook·평가일·관련 리서치 상위 목록까지 기존 기록과 완전 일치 확인(신용평가 카드 힌트만 12/4 확인으로 갱신). <b>최근 뉴스 점검(10:01):</b> 5개사 다음뉴스 검색 전체 재확인 — SK디스커버리·SK케미칼·SK가스·SK플라즈마는 신규 없음(전 매체가 "최태원 장녀 최윤정 SK 수펙스 합류" 등 그룹 전종목 임원인사 열거식 기사, 화학·가스 업종 브랜드평판 순위 열거식 기사, 기존 반영 사안의 재보도·오매칭(SK바이오팜/반도체 플라즈마 키워드 혼동)만 확인돼 전부 제외) · <b>SK바이오사이언스 1건 신규 반영</b>(뉴스클레임 "국립경국대 의대 신설 축하 도민 보고회" — 경북 안동 보고회에서 김훈 SK바이오사이언스 글로벌 Biz 대표가 의대·부속병원과 지역 백신·바이오산업 인프라를 연계한 산학연병 생태계 구축 비전을 발표, 최고령 3건(11/25일자 특허소송·주가 모멘텀 기사 3건) 제외해 최신 8건 유지). <b>공시</b> — DART 오늘의 공시 실시간 피드 확인(10:11 기준, 전체 40건 중 상단 노출분) — 5개사 매칭 없음, 신규 없음. 09시대 첫 회차이나 5-1 DART 일일 전사 재동기화 단계(회사별 통합검색 자동완성 드롭다운 조작 필요)는 이번 회차에서 시간 관계상 건너뜀 — 다음 09시대 회차에서 재시도 필요. <b>종토방</b> — skd_board.json(generated_at 2026-12-04T09:30:02)이 전일 마지막 반영 수집시각(12/3 16:30)보다 새로워 4개사 재확인: <b>SK디스커버리는 최신 게시글이 여전히 12.03 16:17 "정말 재미없는 주식"으로 전일 17:08 회차 반영분과 동일</b>(신규 진입·퇴장 없음, 구성 비율 긍정20%·부정27% 변동 없음) · <b>SK케미칼은 신규 1건 진입</b>("못가는 이유는" 12.03 19:28 — 본문 "매동보면 왜 안가는지 보임ㅋㅋ"로 저조한 매매동향을 비꼬는 게시글이라 neg 분류), 최고령 1건("정말" neu·공감0) 퇴장 — <b>구성 비율 부정20%→27%로 악화</b>(긍정33% 유지), 최다 공감 "치매치료제"(공감9) 단독 1위 유지 · <b>SK가스는 신규 1건 진입</b>("공개매수후 상폐 갑시다" 12.04 08:48 — 본문 "유통물량 20프로 공개매수후 상폐갑시다 지금 공개매수하면 주당 25만원이면 가능해요"로 고가 공개매수·상장폐지를 기대하는 게시글이라 pos 분류), 최고령 1건("주식 리딩 형사고발..." neu·공감1) 퇴장 — <b>구성 비율 긍정0%→7%로 개선</b>(부정93% 유지), 최다 공감 "자사주 진짜 아래호가에 걸었나요" · "프로그램 이렇게 누르게 되어있나요"(각 공감4) 공동 1위 유지 · <b>SK바이오사이언스는 신규 2건 진입</b>("매수물량 받쳐놓고" 12.04 09:21 — 본문 "밑으로 매도치는 넘들 주가조작으로 수사하라"로 매도 세력을 비난하는 게시글이라 neg 분류 · "5거래일째 하락 중~~" 12.04 09:06 — 본문 "제발 삼바나 셀트에 합병 해라~~안되면 상폐시켜라~~"로 합병·상장폐지를 요구하는 강한 비판 게시글이라 neg 분류), 최고령 2건("외인이 버티고" neg·공감2, "이거머니???목표가 푸하하하" neg·공감8) 퇴장 — <b>구성 비율 변동 없음</b>(긍정7%·부정87%, neg 2건 퇴장·neg 2건 신규 진입으로 상쇄), 최다 공감 "이제는 인정할랍니다"(공감14) 단독 1위 유지. 상단 '여론(네이버 200건)' 배지는 4개사 단순평균 기준 <b>긍정 15%→17%로 개선·부정 57%→59%로 악화</b>(SK케미칼·SK가스 구성 변화가 주 요인). 종토방 수집시각 힌트를 12/4 09:30으로 갱신.</li>
       <li><b>정기 갱신(12/3 17:08, 평일 09:58~16:58 여덟 번째·마지막 회차):</b> PC 헬스체크 정상 — skd_board_log.txt 마지막 "수집 시작" 2026-12-03 16:30:02(약 38분 전)·skd_publish.log 마지막 업로드 2026-12-03 16:05:07(약 1시간3분 전), 양쪽 모두 임계치(90분) 이내로 크롤러·퍼블리셔 정상 가동 확인. <b>가격·거시변수</b> — 4종목 다음금융 재확인 결과 전일 종가 대비 변동 없음(SKD 66,300원 +1.53%·SKC 41,050원 +0.24%·SKG 216,500원 +0.93%·SKB 38,700원 -0.77% 모두 유지), 당일(12.3) 스파크라인 값 재갱신(신규 추가 아님, 동일 최종가로 덮어쓰기). 코스피는 5,518.27(+3.17%)로 변동 없음, 원/달러는 407회차(16:59) 매매기준율 기준 1,323.20원→1,322.60원(-0.32%→-0.37%)으로 추가 하락 — WTI·국고채 3년은 각각 12/2 종가(86.99달러·3.739%) 그대로 유지(신규 거래일 미게시), 사우디 CP·나프타 경과일수는 당일 재확인이라 변동 없음(91일·84일 유지). 4종목 가격 변동이 없어 시가총액·배당수익률·PBR·PER·NAV할인율 재계산 대상 없음(SKD 1.15조·3.02%·PBR0.42배·PER10.1배·NAV할인50%, SKC 7,101억·2.27%, SKG 2.01조·4.16%, SKB 3.04조 모두 유지). <b>증권사·신용평가</b> — 17시대 회차라 규칙상 스킵(오늘 09시대 회차 값 유지). <b>최근 뉴스 점검(17:05):</b> 5개사 다음뉴스 검색 재확인 — SK디스커버리(중앙일보·뉴시스 등 다수 매체의 "SK 임원 인사"·"[인사] SK그룹" 기사가 신규 노출됐으나 각사명 옆에 승진자 이름만 나열하는 그룹 전체 인사 열거식 기사라 제외, 일간NTN·경기신문·빅데이터뉴스·팝콘뉴스·뉴스케이프의 ESG 우수기업 수상 후속 보도도 기존 반영 사안과 동일해 제외)·SK케미칼(뉴스클레임 'SK그룹 인사추적' 기사는 SK케미칼 임원 약력 한 줄 언급뿐이라 제외, 중앙일보·뉴시스의 그룹 전체 인사 열거식 기사도 동일 사유로 제외, 데일리팜 '은행엽엑스 건보급여 생존' 기사는 기존 반영 사안과 동일 주제 반복이라 제외)·SK가스(이뉴스투데이 '행복얼라이언스·SK가스, 울산 결식우려아동에 도시락 지원' 기사는 기존 반영된 이로운넷·뉴스1 '행복두끼' 협약 보도와 동일 사안 중복이라 제외, 일간NTN·경기신문의 ESG 최우수기업 수상 후속 보도도 기존과 동일해 제외)·SK바이오사이언스(아이뉴스24·서울경제·FETV·비즈니스포스트 등 전 매체가 윤현준·배진우 부사장 승진 인사를 재보도했으나 기존 반영된 12.03 머니투데이 보도와 동일 사안이라 제외)·SK플라즈마(보건뉴스·데일리팜·메디칼트리뷴·의료정보·메디소비자뉴스 등이 임진우 QU실장 신규 선임 소식을 재보도했으나 기존 반영 사안과 동일해 제외) 모두 신규 없음 확인 완료. <b>공시</b> — DART 오늘의 공시 실시간 피드 확인(17:04 기준, 전체 293건 중 상단 노출분) — 5개사 매칭 없음, 신규 없음. 17시대 회차라 5-1 DART 일일 전사 재동기화 단계는 규칙상 스킵. <b>종토방</b> — skd_board.json(generated_at 2026-12-03T16:30:02)이 직전 반영 수집시각(12/3 15:30)보다 새로워 4개사 재확인: <b>SK디스커버리는 수개월째 반복되던 캐시·지연 현상이 이번 회차에 정상 해소</b> — 신규 1건 진입("정말 재미없는 주식" 16:17 — 본문 "거래량도 없고 ..호가도 텅텅"으로 거래 부진과 무관심을 한탄하는 게시글이라 neg 분류), 기존 최상단이던 12.01 09:18 "주가누르기 방지법 통과됐다"는 네이버 원글이 삭제된 것으로 확인돼(최근 50건 전체 재조회에도 미검색) 목록에서 퇴장 — <b>구성 비율 긍정27%→20%·부정20%→27%로 악화</b>, 최다 공감 "주가가 또다시 흐르네요.."(공감9) 단독 1위 유지 · <b>SK케미칼은 15건 구성·공감수까지 기존 기록과 완전 동일</b>(신규 진입·퇴장 없음) · <b>SK가스도 15건 구성·공감수까지 기존 기록과 완전 동일</b>(신규 진입·퇴장 없음) · <b>SK바이오사이언스는 신규 2건 진입</b>("인사 발표 났네요" 15:45 — 본문 "축하드립니다ㅗ 보내 드립니다많이들 쳐먹어 또 보내줄게"로 임원 승진 인사를 비꼬는 조롱조 게시글이라 neg 분류 · "쓰레기 언제 십만원 가냐," 15:32 — 본문 "회사는 머하는 가?"로 회사를 직접 '쓰레기'로 지칭하는 강한 비난 게시글이라 neg 분류), 최고령 2건("오랫만에 놀러와밧다" neu·공감3, "난 말해줬다~~" neg·공감7) 퇴장 — <b>구성 비율 긍정7% 유지·부정80%→87%로 악화</b>, 기존 게시글 공감수도 일부 갱신("도둑놈들은 감빵가는데" 공감1→2·"매집을 싹다 끌어모우는게" 공감1→2·"나가라는 안재용은 안나가고 왠 부사장들 승진 소식만 있냐???" 공감2→5·"비젼없는 바사" 공감7→8), 최다 공감 "이제는 인정할랍니다"(공감14) 단독 1위 유지. 상단 '여론(네이버 200건)' 배지는 4개사 단순평균 기준 <b>긍정 17%→15%로 개선·부정 53%→57%로 악화</b>(SKD·SKB 부정 비중 확대가 주 요인이나 SKD 캐시 해소로 인한 긍정 복귀분이 일부 상쇄). 종토방 수집시각 힌트를 12/3 16:30으로 갱신.</li>
@@ -798,20 +758,17 @@
     </ol>
   </section>
 </div>
-
 <div class="tip" id="tip" role="tooltip"></div>
-
 <script>
 (function(){
   // ---------- data ----------
   // status: dart=공시, ref=참고, ex=예시
-  const KOSPI_S = [5683.8, 5383.8, 5059.69, 5018.85, 5239.13, 5349.95, 5100.5, 4968.48, 5067.44, 5137.89, 4869.96, 4708.54, 5006.03, 4697.51, 4711.21, 4915.68, 5221.17, 5284.58, 5348.86, 5518.27, 5666.78];;
+  const KOSPI_S = [5683.8, 5383.8, 5059.69, 5018.85, 5239.13, 5349.95, 5100.5, 4968.48, 5067.44, 5137.89, 4869.96, 4708.54, 5006.03, 4697.51, 4711.21, 4915.68, 5221.17, 5284.58, 5348.86, 5518.27, 5443.69];;
   const FX_S = [1340.5, 1340.6, 1355.5, 1349.5, 1335.5, 1335.9, 1335.2, 1338.0, 1331.0, 1330.4, 1335.5, 1345.2, 1343.2, 1343.6, 1343.7, 1335.5, 1328.1, 1325.8, 1326.70, 1322.60, 1317.40];;
   const FXDAYS = ['11.4', '11.5', '11.6', '11.9', '11.10', '11.11', '11.16', '11.17', '11.18', '11.19', '11.20', '11.23', '11.24', '11.25', '11.26', '11.27', '11.30', '12.1', '12.2', '12.3', '12.4'];
   const TDAYS = ['11.4', '11.5', '11.6', '11.9', '11.10', '11.11', '11.16', '11.17', '11.18', '11.19', '11.20', '11.23', '11.24', '11.25', '11.26', '11.27', '11.30', '12.1', '12.2', '12.3', '12.4'];
-  const cos = [{"key": "skd", "name": "SK디스커버리", "code": "006120", "holding": true, "price": 65400, "chg": -900, "pct": -1.36, "status": "ref", "mcap": "1.14조", "dy": "3.06%", "color": "var(--s1)", "spark": [60000, 62100, 62200, 65700, 65200, 67300, 68700, 66600, 68200, 67100, 63000, 63100, 63200, 61200, 64300, 65000, 67600, 67700, 65300, 66300, 65400], "sparkNote": "11.4~12.4 종가 21일", "sparkDates": ["11.4", "11.5", "11.6", "11.9", "11.10", "11.11", "11.16", "11.17", "11.18", "11.19", "11.20", "11.23", "11.24", "11.25", "11.26", "11.27", "11.30", "12.1", "12.2", "12.3", "12.4"]}, {"key": "skc", "name": "SK케미칼", "code": "285130", "price": 41050, "chg": 0, "pct": 0.00, "status": "ref", "mcap": "7,101억", "dy": "2.27%", "color": "var(--s2)", "spark": [42600, 44050, 43350, 43250, 43150, 40600, 39200, 38150, 38300, 39000, 38400, 37400, 39550, 40400, 40750, 42450, 42400, 41500, 40950, 41050, 41050], "sparkNote": "11.4~12.4 종가 21일", "sparkDates": ["11.4", "11.5", "11.6", "11.9", "11.10", "11.11", "11.16", "11.17", "11.18", "11.19", "11.20", "11.23", "11.24", "11.25", "11.26", "11.27", "11.30", "12.1", "12.2", "12.3", "12.4"]}, {"key": "skg", "name": "SK가스", "code": "018670", "price": 214500, "chg": -2000, "pct": -0.92, "status": "ref", "mcap": "1.99조", "dy": "4.20%", "color": "var(--s3)", "spark": [236500, 225000, 234000, 242000, 241000, 239500, 235000, 229500, 223000, 212000, 214000, 209500, 213000, 213500, 215500, 221000, 219500, 221500, 214500, 216500, 214500], "sparkNote": "11.4~12.4 종가 21일", "sparkDates": ["11.4", "11.5", "11.6", "11.9", "11.10", "11.11", "11.16", "11.17", "11.18", "11.19", "11.20", "11.23", "11.24", "11.25", "11.26", "11.27", "11.30", "12.1", "12.2", "12.3", "12.4"]}, {"key": "skb", "name": "SK바이오사이언스", "code": "302440", "price": 37800, "chg": -900, "pct": -2.33, "status": "ref", "mcap": "2.97조", "dy": "—", "color": "var(--s4)", "spark": [34500, 36950, 38400, 40400, 39700, 39500, 39300, 39900, 38200, 38200, 38500, 36850, 36900, 40200, 39500, 40600, 40050, 39650, 39000, 38700, 37800], "sparkNote": "11.4~12.4 종가 21일", "sparkDates": ["11.4", "11.5", "11.6", "11.9", "11.10", "11.11", "11.16", "11.17", "11.18", "11.19", "11.20", "11.23", "11.24", "11.25", "11.26", "11.27", "11.30", "12.1", "12.2", "12.3", "12.4"]}];
+  const cos = [{"key": "skd", "name": "SK디스커버리", "code": "006120", "holding": true, "price": 64700, "chg": -1600, "pct": -2.41, "status": "ref", "mcap": "1.13조", "dy": "3.09%", "color": "var(--s1)", "spark": [60000, 62100, 62200, 65700, 65200, 67300, 68700, 66600, 68200, 67100, 63000, 63100, 63200, 61200, 64300, 65000, 67600, 67700, 65300, 66300, 64700], "sparkNote": "11.4~12.4 종가 21일", "sparkDates": ["11.4", "11.5", "11.6", "11.9", "11.10", "11.11", "11.16", "11.17", "11.18", "11.19", "11.20", "11.23", "11.24", "11.25", "11.26", "11.27", "11.30", "12.1", "12.2", "12.3", "12.4"]}, {"key": "skc", "name": "SK케미칼", "code": "285130", "price": 40600, "chg": -450, "pct": -1.1, "status": "ref", "mcap": "7,023억", "dy": "2.29%", "color": "var(--s2)", "spark": [42600, 44050, 43350, 43250, 43150, 40600, 39200, 38150, 38300, 39000, 38400, 37400, 39550, 40400, 40750, 42450, 42400, 41500, 40950, 41050, 40600], "sparkNote": "11.4~12.4 종가 21일", "sparkDates": ["11.4", "11.5", "11.6", "11.9", "11.10", "11.11", "11.16", "11.17", "11.18", "11.19", "11.20", "11.23", "11.24", "11.25", "11.26", "11.27", "11.30", "12.1", "12.2", "12.3", "12.4"]}, {"key": "skg", "name": "SK가스", "code": "018670", "price": 212500, "chg": -4000, "pct": -1.85, "status": "ref", "mcap": "1.97조", "dy": "4.24%", "color": "var(--s3)", "spark": [236500, 225000, 234000, 242000, 241000, 239500, 235000, 229500, 223000, 212000, 214000, 209500, 213000, 213500, 215500, 221000, 219500, 221500, 214500, 216500, 212500], "sparkNote": "11.4~12.4 종가 21일", "sparkDates": ["11.4", "11.5", "11.6", "11.9", "11.10", "11.11", "11.16", "11.17", "11.18", "11.19", "11.20", "11.23", "11.24", "11.25", "11.26", "11.27", "11.30", "12.1", "12.2", "12.3", "12.4"]}, {"key": "skb", "name": "SK바이오사이언스", "code": "302440", "price": 37600, "chg": -1100, "pct": -2.84, "status": "ref", "mcap": "2.95조", "dy": "—", "color": "var(--s4)", "spark": [34500, 36950, 38400, 40400, 39700, 39500, 39300, 39900, 38200, 38200, 38500, 36850, 36900, 40200, 39500, 40600, 40050, 39650, 39000, 38700, 37600], "sparkNote": "11.4~12.4 종가 21일", "sparkDates": ["11.4", "11.5", "11.6", "11.9", "11.10", "11.11", "11.16", "11.17", "11.18", "11.19", "11.20", "11.23", "11.24", "11.25", "11.26", "11.27", "11.30", "12.1", "12.2", "12.3", "12.4"]}];
 ;
-
   // 2Q26 results, 억원. null = 미확인
   const res = [
     { name:'SK디스커버리', basis:'연결', rev:97863, revYoy:30.4, op:3303, opYoy:-10.0, pbt:6086, pbtYoy:202.2, ni:4883, note:'9개월 누적 세전이익 +202.2%(6,086억)·순이익 +178.2%(4,883억)로 급증했지만, 영업이익은 오히려 3,303억으로 -10.0% — 세전이익 급증은 거의 전액 영업외손익 개선(1~9월 영업외 -1,654억→+2,784억 흑자전환, 금융·파생평가손익 중심)에 기인하며 본업 수익성은 작년보다 악화. 자회사 누적 — SK가스 세전 6,013억(+78.2%)·SK케미칼 연결 영업익 470억(+21.0%). 연결순이익 중 SK바이오사이언스 등 비지배지분 몫이 상당해 지배주주 귀속분은 이보다 작음', status:'dart', color:'var(--s1)' },
@@ -821,10 +778,8 @@
     { name:'SK가스', basis:'연결', rev:76593, revYoy:35.4, op:3314, opYoy:-18.6, pbt:6013, pbtYoy:78.2, ni:4632, note:'9개월 누적 매출 7조6,593억(+35.4%)·세전이익 6,013억(+78.2%)·순이익 4,632억(+71.8%)은 모두 급증했지만, 영업이익은 3,314억으로 오히려 -18.6% — 2분기 영업손실(-439억)의 영향이 누적 기준에서도 그대로 남아있고, 세전이익 급증은 3분기 단독 순금융손익 +1,354억(파생상품 거래·평가이익 중심, 주27-1)이 누적 기준에서도 핵심 동력임을 시사해 트레이딩·헤지 손익의 분기 변동성이 매우 큼에 유의', status:'dart', color:'var(--s3)' },
     { name:'SK바이오사이언스', basis:'연결', rev:5068, revYoy:8.5, op:-715, opYoy:'적자축소 0.6%', pbt:-582, pbtYoy:'적자축소 9.9%', ni:-382, note:'9개월 누적 매출 5,068억(+8.5%)·영업손실 715억(적자 0.6%p 축소)·세전손실 582억(적자 9.9% 축소)으로 본업은 완만히 개선 중 — IDT바이오로지카(9개월 누적 영업익 223억 +56%)가 개선을 견인. 다만 당기순이익은 -382억으로 적자전환(전년 9개월 누적 +2억 흑자) — 작년엔 법인세수익(이연법인세 등) 648억이 세전손실(-645억)을 상쇄하고도 남았지만, 올해는 법인세수익이 199억으로 줄어 세전손실(-582억)의 대부분이 그대로 순손실로 이어진 영향', status:'dart', color:'var(--s4)' },
   ];
-
   const fmt = n => n==null ? '—' : n.toLocaleString('ko-KR');
   const chipHtml = s => s==='dart' ? '<span class="chip dart">공시</span>' : s==='ref' ? '<span class="chip ref">실제</span>' : s==='na' ? '<span class="chip na">미수집</span>' : '<span class="chip ex">예시</span>';
-
   // ---------- sparkline ----------
   function spark(vals, color, id){
     const w=200, h=40, p=3;
@@ -840,7 +795,6 @@
       <circle cx="${last[0].toFixed(1)}" cy="${last[1].toFixed(1)}" r="3.5" fill="${color}" stroke="var(--surface)" stroke-width="2" vector-effect="non-scaling-stroke"/>
     </svg>`;
   }
-
   // ---------- tickers ----------
   document.getElementById('tickers').innerHTML = cos.map((c,i)=>{
     const dir = c.chg>0?'up':c.chg<0?'down':'flat';
@@ -854,11 +808,9 @@
       <div class="foot"><span>시총 <b class="num">${c.mcap}</b></span><span>배당수익률 <b class="num">${c.dy}</b></span></div>
     </article>`;
   }).join('');
-
   // market-var sparklines
   document.querySelectorAll('[data-spark="fx"]').forEach(el=>el.innerHTML=spark(FX_S,'var(--s1)','fx'));
   document.querySelectorAll('[data-spark="kospi"]').forEach(el=>el.innerHTML=spark(KOSPI_S,'var(--s3)','kospi'));
-
   // ---------- market variables (일별/월별 시계열) ----------
   const MKT = [
     { key:'wti', name:'WTI (달러/배럴)', color:'var(--s3)', unit:'달러', dec:1,
@@ -890,9 +842,7 @@
       <div class="why">${m.why}</div>
     </div>`;
   }).join('');
-
   // ---------- results table ----------
-
   const yoy = v => v==null ? '' : typeof v==='string' ? `<span class="yoy ${(v.includes('축소')||v.includes('흑자'))?'':'down'}">${v}</span>` : `<span class="yoy ${v>0?'up':'down'}">${v>0?'+':''}${v.toFixed(1)}%</span>`;
   const num2 = v => v==null ? '—' : (v<0 ? '△'+fmt(-v) : fmt(v));
   const cell = (v,y) => `<td class="num"><span class="${v!=null&&v<0?'neg':''}">${num2(v)}</span>${yoy(y)}</td>`;
@@ -904,7 +854,6 @@
       <td class="note">${r.note}</td>
     </tr>`).join('')}</tbody>
   </table></div>`;
-
   // ---------- broker & rating reports ----------
   const RPT = [
     { co:'SK디스커버리', code:'006120', tp:85000, opTxt:'매수', rows:[ {b:'DB증권',d:'10.6',t:85000,o:'매수',x:'신규'} ], note:'DB증권이 10/6 커버리지 개시(신규) — 그간 지주사 커버리지 공백이 해소된 첫 정식 리포트' },
@@ -939,9 +888,7 @@
     const rs = (c.rs||[]).map(x=>`<div class="rrow"><span style="min-width:0">${x.t}</span><small style="white-space:nowrap">${x.d}</small></div>`).join('');
     return `<div class="mvg">${head}${rs}${c.note?`<div class="why">${c.note}</div>`:''}</div>`;
   }).join('');
-
   // ---------- news (실제 보도) + quotes (예시) ----------
-
   const newsByCo = {
     'SK디스커버리': [
       { color:'var(--s1)', date:'12.02', src:'에너지경제', tag:'', tagTxt:'ESG·시상', t:'한국ESG기준원, ESG·지배구조 우수기업 11곳 시상...코스닥서 첫 대상 나와', url:'http://v.daum.net/v/20261202161630309', why:'한국ESG기준원(KCGS)이 서울 여의도 한국거래소에서 연 2026년 우수기업 시상식에서 SK디스커버리가 우수상을 수상(ESG 부문 최우수상은 SK가스) — 이사회 중심 의사결정과 계열사 간 내부거래 감독 강화 등이 반영된 지주사 차원의 ESG 평가 성과가 공식 인정된 소식.' },
@@ -995,7 +942,6 @@
     ],
   };
   const news = Object.entries(newsByCo).flatMap(([co,list])=>list.map(n=>({...n, co}))).sort((a,b)=> (b.date>a.date)-(a.date>b.date) ).slice(0,14);
-
   const newsRender = list => list.map(n=>`<div class="n">
     <span class="sw" style="background:${n.color}"></span>
     <div>
@@ -1013,10 +959,6 @@
   ntabs.innerHTML = newsCos.map(n=>`<button type="button" role="tab" data-n="${n}" aria-selected="false">${n==='전체'?'전체':`<span class="sw" style="background:${newsByCo[n][0].color}"></span>`+n.replace('SK바이오사이언스','SK바사')}</button>`).join('');
   ntabs.addEventListener('click', e=>{ const b=e.target.closest('button'); if(b) showNews(b.dataset.n); });
   showNews('전체');
-
-
-
-
   // ---------- disclosures (DART) ----------
   const disc = {
     'SK디스커버리': { color:'var(--s1)', items:[
@@ -1155,13 +1097,12 @@
   dtabs.innerHTML = names.map(n=>`<button type="button" role="tab" data-n="${n}" aria-selected="false"><span class="sw" style="background:${disc[n].color}"></span>${n}</button>`).join('');
   dtabs.addEventListener('click', e=>{ const b=e.target.closest('button'); if(b) showDisc(b.dataset.n); });
   showDisc('SK가스');
-
   // ---------- board sentiment (예시) ----------
   const board = [
     { n:'SK디스커버리', cnt:15, p:20, g:27, kw:["10:30 수집 — 최신 게시글이 여전히 12.03 16:17 \"정말 재미없는 주식\"으로, 직전 09:30 회차 반영분과 동일(신규 진입·퇴장 없음) — 구성 비율 변동 없음(긍정20%·부정27%), 최다 공감은 \"주가가 또다시 흐르네요..\"(공감9) 단독 1위 유지"], top:"\"주가가 또다시 흐르네요..\" (공감 9, 단독, 변동 없음)" },
     { n:'SK케미칼', cnt:15, p:33, g:27, kw:["10:30 수집 — 15건 구성·공감수까지 직전 09:30 회차 기록과 완전 동일(신규 진입·퇴장 없음) — 구성 비율 변동 없음(긍정33%·부정27%), 최다 공감은 \"치매치료제\"(공감9) 단독 1위 유지"], top:"\"치매치료제\" (공감 9, 단독, 변동 없음)" },
-    { n:'SK가스', cnt:15, p:7, g:93, kw:["10:30 수집 — 신규 4건 진입(\"상폐해야지\" 10:26 · \"코스피 1000,p 오를동안\" 10:22 · \"욕도아까운 레기회사\" 10:01 · \"아 힘들다\" 09:54, 전부 자사주 매입·주가 부진에 대한 불만·조롱 게시글이라 neg 분류), 최고령 4건(\"저pbr주상폐해야겠네...\" · \"프로그램 이렇게 누르게 되어있나요\" neg·공감4 · \"프로그램은 오늘도\" · \"이렇게할거면\") 퇴장 — 구성 비율 변동 없음(긍정7%·부정93%), 종전 공동 1위였던 \"프로그램 이렇게 누르게 되어있나요\"(공감4)가 퇴장하면서 \"자사주 진짜 아래호가에 걸었나요\"가 공감4→5로 갱신되며 단독 1위로 전환"], top:"\"자사주 진짜 아래호가에 걸었나요\" (공감 5, 단독 1위로 전환)" },
-    { n:'SK바이오사이언스', cnt:15, p:0, g:80, kw:["10:30 수집 — 신규 7건 진입(\"주가 넘 하네\" 10:28·\"얘네들은 내가 3만원깬다는말이\" 10:13(공매도 조롱)·\"바이오팜이 삼바 잡는다\" 07:47(최윤정 인사 정보성, neu)·\"일주일째 반도치 폭등=바사떡락\" 07:39·\"ㅆㄹㄱㅎㅅ\" 22:02(neu)·\"몇원에들매달려 잇나요\" 18:58·\"바이오 사이언스 같은 소리하네\" 17:14), 최고령 7건(\"인사 발표 났네요\"·\"도둑놈들은 감빵가는데\"·\"겆저리를 확 담궈버리까 보다\" 등 Naver 원글 삭제로 미검색 3건 포함·\"이제는 인정할랍니다\" 공감19·\"자 난 이제\"·\"sk바팜이랑\"·\"시간이 걸려도\") 퇴장 — 구성 비율 긍정7%→0%·부정87%→80%로 변동(퇴장한 유일한 긍정 글 \"시간이 걸려도\"가 창밖으로 밀려나며 긍정 소멸), 역대 최다 공감이던 \"이제는 인정할랍니다\"(공감19, 증가)가 최신 15건 밖으로 밀려나면서 최다 공감이 \"태원이가 포기한 기업~~\"(공감15)으로 교체"], top:"\"태원이가 포기한 기업~~\" (공감 15, 단독 1위로 교체)" }
+    { n:'SK가스', cnt:15, p:0, g:100, kw:["11:30 수집 — 신규 1건 진입(\"자사주 매수 중지해야 오른다\" 10:39 — 1천주씩 나눠 매수하는 자사주 매입 방식을 비판하며 담당자 교체를 요구하는 비판 게시글이라 재분류 neg, 크롤러 자체 분류는 pos였음), 최고령 1건(\"공개매수후 상폐 갑시다\" pos·공감2) 퇴장 — 구성 비율 긍정7%→0%·부정93%→100%로 악화(마지막 남은 긍정 글이 퇴장), 기존 게시글 공감수도 일부 갱신(\"상폐해야지\" 공감0→1·\"코스피 1000,p 오를동안\" 공감0→1·\"욕도아까운 레기회사\" 공감0→1), 최다 공감은 \"자사주 진짜 아래호가에 걸었나요\"(공감5) 단독 1위 유지"], top:"\"자사주 진짜 아래호가에 걸었나요\" (공감 5, 단독 1위 유지)" },
+    { n:'SK바이오사이언스', cnt:15, p:0, g:80, kw:["11:30 수집 — 신규 4건 진입(\"회사가 이래도\" 11:26(성과급 비꼬는 불만, neg)·\"반도체 수급 말하는애들은 개그맨이노~~\" 11:20(주가 부진을 반도체 수급 탓하는 이들을 조롱하는 냉소적 글이라 재분류 neg, 크롤러 자체 분류는 pos였음)·\"진짜\" 11:09(욕도 아깝다는 불만, 재분류 neg, 크롤러 자체 분류는 neu였음)·\"코스피가 2.5%오르는데 하락종목이 2배가까이 많음\" 10:45(증시 구조 냉소, neg)), 최고령 4건(\"나가라는 안재용은 안나가고...\" 공감10·\"비젼없는 바사\" 공감11·\"태원이가 포기한 기업~~\" 공감15·\"대한민국 망해라 나만 죽기 싫다\" 공감7, 모두 neg) 퇴장 — 구성 비율 변동 없음(긍정0%·부정80%, neg 4건 퇴장·neg 4건 신규 진입으로 상쇄), 기존 게시글 공감수도 일부 갱신(\"주가 넘 하네\" 공감0→1·\"얘네들은 내가 3만원깬다는말이\" 공감1→2), 역대 최다 공감이던 \"태원이가 포기한 기업~~\"(공감15)이 최신 15건 밖으로 밀려나면서 최다 공감이 \"쓰레기 언제 십만원 가냐,\"(공감3)로 교체"], top:"\"쓰레기 언제 십만원 가냐,\" (공감 3, 단독 1위로 교체)" }
   ];
   const codes = { 'SK디스커버리':'006120','SK케미칼':'285130','SK가스':'018670','SK바이오사이언스':'302440' };
   const boardNames = ['SK디스커버리','SK케미칼','SK가스','SK바이오사이언스'];
@@ -1169,14 +1110,14 @@
   const sLabel = { pos:'긍정', neg:'부정', neu:'중립' };
   const posts = {
     'SK디스커버리': [
-      { s:"neg", t:'정말 재미없는 주식', b:'거래량도 없고 ..호가도 텅텅', ag:0, dis:0, when:"12.03 16:17", src:'네이버', url:"https://finance.naver.com/item/board_read.naver?code=006120&nid=433317669" },
+      { s:"neg", t:'정말 재미없는 주식', b:'거래량도 없고 ..호가도 텅텅', ag:1, dis:0, when:"12.03 16:17", src:'네이버', url:"https://finance.naver.com/item/board_read.naver?code=006120&nid=433317669" },
       { s:"neu", t:'[AI 요약] 에스케이디스커버리의 단일판매ㆍ공급계약 정정 소식이 발표되었어요📢', b:'', ag:0, dis:0, when:"11.30 17:05", src:'네이버', url:"https://finance.naver.com/item/board_read.naver?code=006120&nid=433127543" },
       { s:"neu", t:'[AI 요약] 에스케이디스커버리, 자회사의 주요경영사항 발표📢', b:'', ag:0, dis:0, when:"11.30 17:00", src:'네이버', url:"https://finance.naver.com/item/board_read.naver?code=006120&nid=433127330" },
-      { s:"neu", t:'꼬롬한데.', b:'안 털릴건데 ㅎㅎ', ag:0, dis:0, when:"11.30 13:51", src:'네이버', url:"https://finance.naver.com/item/board_read.naver?code=006120&nid=433113332" },
+      { s:"neu", t:'꼬롬한데.', b:'안 털릴건데 ㅎㅎ', ag:1, dis:0, when:"11.30 13:51", src:'네이버', url:"https://finance.naver.com/item/board_read.naver?code=006120&nid=433113332" },
       { s:"neg", t:'모아경제tv 사기리딩방', b:'수익률사기, 환불먹튀,회비현금유도등등~이 사기업체로 피해를 보신분은 금감원1332로 신고에 동참해주세요 ~', ag:0, dis:0, when:"11.28 21:41", src:'네이버', url:"https://finance.naver.com/item/board_read.naver?code=006120&nid=433070935" },
       { s:"neu", t:'주식리딩형사고발하여 환불및 합의금 받는법', b:'주식리딩 형사고발하여 환불 및 합의금 받는 법이전에 민사소송을 통한 환불 방법을 설명했지만, 상대방이 불법 영업을 했다면 경찰에 형사 고소·고발을 통해 수사가 진행되는 과정에서 피해금을 돌려받거나 합의금을 받는 것이 훨씬 효과적일 수 있습니다1. 어떤 행위가 불법인가유료 주식리딩은 영업 방식에 따라 유사투자자문업 신고 또는 정식 투자자문업 등록이 필요합니다', ag:0, dis:0, when:"11.28 14:31", src:'네이버', url:"https://finance.naver.com/item/board_read.naver?code=006120&nid=433067870" },
       { s:"neu", t:'[AI 요약] 에스케이디스커버리의 단일판매ㆍ공급계약 체결 정정 소식이 발표되었어요📢', b:'', ag:0, dis:0, when:"11.27 18:45", src:'네이버', url:"https://finance.naver.com/item/board_read.naver?code=006120&nid=433051897" },
-      { s:"neu", t:'현대 삼성배당금보니', b:'후덜덜 우린5천원 반아니 삼분지일 3천원언제오나 주가도안오르고 장난치고3천이라도주라 힘좀내자', ag:3, dis:1, when:"11.27 14:43", src:'네이버', url:"https://finance.naver.com/item/board_read.naver?code=006120&nid=433038330" },
+      { s:"neu", t:'현대 삼성배당금보니', b:'후덜덜 우린5천원 반아니 삼분지일 3천원언제오나 주가도안오르고 장난치고3천이라도주라 힘좀내자', ag:4, dis:1, when:"11.27 14:43", src:'네이버', url:"https://finance.naver.com/item/board_read.naver?code=006120&nid=433038330" },
       { s:"pos", t:'5% 이상 상승했어요 🎉', b:'', ag:0, dis:0, when:"11.26 12:53", src:'네이버', url:"https://finance.naver.com/item/board_read.naver?code=006120&nid=432962759" },
       { s:"pos", t:'오늘 수급', b:'요몇일 외인들은 계속들어오고 오늘도 아래서 3만5천주나 개인 투매물량 받아먹었는데...이게 좋은 신호인지... 차트보면 단기 쌍바닥이긴한데...주주환원공시나 시원하게 공시나오면 위로 바로 쏠건데....6만아래는 가지말자 ㅠㅠ', ag:3, dis:0, when:"11.25 17:37", src:'네이버', url:"https://finance.naver.com/item/board_read.naver?code=006120&nid=432900372" },
       { s:"neu", t:'디스커버리가 큐로셀에 엄청난투자 대박소식', b:'큐로셀 뒷배가 디스커버리 ㅎ', ag:3, dis:0, when:"11.25 09:33", src:'네이버', url:"https://finance.naver.com/item/board_read.naver?code=006120&nid=432841547" },
@@ -1187,7 +1128,7 @@
     ],
     'SK케미칼': [
       { s:"neg", t:'못가는 이유는', b:'매동보면 왜 안가는지 보임ㅋㅋ', ag:2, dis:0, when:"12.03 19:28", src:'네이버', url:"https://finance.naver.com/item/board_read.naver?code=285130&nid=433325340" },
-      { s:"pos", t:'저평가 이건 완전 ㅇㅇ', b:'잘봐라 앞으로 흐름', ag:0, dis:0, when:"12.03 14:26", src:'네이버', url:"https://finance.naver.com/item/board_read.naver?code=285130&nid=433308655" },
+      { s:"pos", t:'저평가 이건 완전 ㅇㅇ', b:'잘봐라 앞으로 흐름', ag:0, dis:2, when:"12.03 14:26", src:'네이버', url:"https://finance.naver.com/item/board_read.naver?code=285130&nid=433308655" },
       { s:"neu", t:'버킷이', b:'영웅이냐 0ㅑㅇ 아치지... 장기투자,,,,, 어쩌다 투자해 돈벌었지 바로알자... 제발.그때는 그랬다. GR 영웅대접은 어차티 Back걸', ag:0, dis:0, when:"12.02 21:21", src:'네이버', url:"https://finance.naver.com/item/board_read.naver?code=285130&nid=433262429" },
       { s:"neg", t:'4마넌을 벗어나질못하네', b:'꾸엑~~ㅋㅋ', ag:2, dis:0, when:"12.02 10:48", src:'네이버', url:"https://finance.naver.com/item/board_read.naver?code=285130&nid=433224793" },
       { s:"neg", t:'살려주세요.', b:'주여주여주여... 탈출하게 하소서', ag:5, dis:1, when:"11.30 20:58", src:'네이버', url:"https://finance.naver.com/item/board_read.naver?code=285130&nid=433134568" },
@@ -1203,11 +1144,11 @@
       { s:"neu", t:'치매치료제', b:'주가도 치매걸렸으니까 주가에도 처방해라', ag:9, dis:1, when:"11.18 16:01", src:'네이버', url:"https://finance.naver.com/item/board_read.naver?code=285130&nid=432433052" },
     ],
     'SK가스': [
-      { s:"neg", t:'상폐해야지', b:'뭐하는짓이냐 진짜 너무하네 작전하냐 주주가치재고가하방으로35프로냐 프로그램 확인해봐야지 아남 그냥개인회사만들어 pbr1로해서 공개매수해', ag:0, dis:0, when:"12.04 10:26", src:'네이버', url:"https://finance.naver.com/item/board_read.naver?code=018670&nid=433357797" },
-      { s:"neg", t:'코스피 1000,p 오를동안', b:'30% 하락한건가요?인버스인가요?', ag:0, dis:0, when:"12.04 10:22", src:'네이버', url:"https://finance.naver.com/item/board_read.naver?code=018670&nid=433357355" },
-      { s:"neg", t:'욕도아까운 레기회사', b:'자사주 매입은 핑계고 기관이랑 짜고 주가눌러서 지분 매집해서 져가에 자진상폐하려고 하는거 뻔히보이네 주주가치재고였으면 이렇게 아래호가에 상도없이 매집안하지', ag:0, dis:0, when:"12.04 10:01", src:'네이버', url:"https://finance.naver.com/item/board_read.naver?code=018670&nid=433354764" },
+      { s:"neg", t:'자사주 매수 중지해야 오른다', b:'자사주 1천주씩 매수말고 하루에 모두사고 마무리해라 그놈의 1천주땜에 호가창 위에 매물이 잔뜩 쌓인다 자사주 매수방법보니 주식담당자를 즉시 교체해라 초짜중 초짜다', ag:2, dis:0, when:"12.04 10:39", src:'네이버', url:"https://finance.naver.com/item/board_read.naver?code=018670&nid=433359152" },
+      { s:"neg", t:'상폐해야지', b:'뭐하는짓이냐 진짜 너무하네 작전하냐 주주가치재고가하방으로35프로냐 프로그램 확인해봐야지 아남 그냥개인회사만들어 pbr1로해서 공개매수해', ag:1, dis:0, when:"12.04 10:26", src:'네이버', url:"https://finance.naver.com/item/board_read.naver?code=018670&nid=433357797" },
+      { s:"neg", t:'코스피 1000,p 오를동안', b:'30% 하락한건가요?인버스인가요?', ag:1, dis:0, when:"12.04 10:22", src:'네이버', url:"https://finance.naver.com/item/board_read.naver?code=018670&nid=433357355" },
+      { s:"neg", t:'욕도아까운 레기회사', b:'자사주 매입은 핑계고 기관이랑 짜고 주가눌러서 지분 매집해서 져가에 자진상폐하려고 하는거 뻔히보이네 주주가치재고였으면 이렇게 아래호가에 상도없이 매집안하지', ag:1, dis:0, when:"12.04 10:01", src:'네이버', url:"https://finance.naver.com/item/board_read.naver?code=018670&nid=433354764" },
       { s:"neg", t:'아 힘들다', b:'본전이 오면 팔고 삼성전자 하이닉스로 갈아타려고 했더니본전이 오지 않네요그냥 손절하고 갈아타야 하나 고민이 생기네요', ag:1, dis:0, when:"12.04 09:54", src:'네이버', url:"https://finance.naver.com/item/board_read.naver?code=018670&nid=433353872" },
-      { s:"pos", t:'공개매수후 상폐 갑시다', b:'유통물량 20프로 공개매수후 상폐갑시다 지금 공개매수하면 주당 25만원이면 가능해요', ag:2, dis:0, when:"12.04 08:48", src:'네이버', url:"https://finance.naver.com/item/board_read.naver?code=018670&nid=433344294" },
       { s:"neg", t:'코스피가 3% 넘게 오르는데도', b:'보합수준은 개탄스럽네요', ag:0, dis:0, when:"12.03 15:00", src:'네이버', url:"https://finance.naver.com/item/board_read.naver?code=018670&nid=433311787" },
       { s:"neg", t:'돈이없어서 못사네', b:'물타기해야는데', ag:1, dis:0, when:"12.03 14:36", src:'네이버', url:"https://finance.naver.com/item/board_read.naver?code=018670&nid=433309526" },
       { s:"neg", t:'오늘은 유안타 창구땜에 못가네요', b:'매크로매도 걸어놨네오늘은 힘듬', ag:0, dis:0, when:"12.03 14:21", src:'네이버', url:"https://finance.naver.com/item/board_read.naver?code=018670&nid=433308139" },
@@ -1220,21 +1161,21 @@
       { s:"neg", t:'얘는 혼자 다시 지하실로 가네요', b:'지수가 엄청올랐는데도그동안', ag:0, dis:0, when:"12.02 14:51", src:'네이버', url:"https://finance.naver.com/item/board_read.naver?code=018670&nid=433244441" },
     ],
     'SK바이오사이언스': [
-      { s:"neg", t:'주가 넘 하네', b:'몇년째 바닥ㅠ', ag:0, dis:0, when:"12.04 10:28", src:'네이버', url:"https://finance.naver.com/item/board_read.naver?code=302440&nid=433357982" },
-      { s:"neg", t:'얘네들은 내가 3만원깬다는말이', b:'장난인줄 알았나보네ㅋㅋㅋㅋㅋㅋㅋㅋ미리 다 알려줘도 찬티질만 하더니내가 초짜들이 좋아하는 헤드엔숄더 만들고 3만원깨러 간다고 미리 말해줘도~~우리 공매도 최종 목표가는 5700원이다이것도 한 수없이 말해준듯알아서 잘 피해라잉', ag:1, dis:1, when:"12.04 10:13", src:'네이버', url:"https://finance.naver.com/item/board_read.naver?code=302440&nid=433356302" },
+      { s:"neg", t:'회사가 이래도', b:'연말 성과급 얼마가져가는지 궁금.하이닉스 십분의 일?만년적자, 주식폭망 회사가 과연 얼마나 주고있으까', ag:0, dis:0, when:"12.04 11:26", src:'네이버', url:"https://finance.naver.com/item/board_read.naver?code=302440&nid=433364381" },
+      { s:"neg", t:'반도체 수급 말하는애들은 개그맨이노~~', b:'최근 반도체 수급말고 다른 종목 섹터들에 수급 다 이동됐고 어제는 대부분 모든 종목이 올랐는데 얘는 내렸고반도체슈퍼사이클이 sk바사 상장하고나서부터 계속 쭉 이어졌노?내리는거 반도체 탓하지 말그레이~~매수 누른 손가락을 탓하레이남탓만하면 매번 돈만 꼰데이~', ag:0, dis:0, when:"12.04 11:20", src:'네이버', url:"https://finance.naver.com/item/board_read.naver?code=302440&nid=433363662" },
+      { s:"neg", t:'진짜', b:'이것도 주식이라고올라도 내려내림 더내려정말 욕도아깝다', ag:1, dis:0, when:"12.04 11:09", src:'네이버', url:"https://finance.naver.com/item/board_read.naver?code=302440&nid=433362564" },
+      { s:"neg", t:'코스피가 2.5%오르는데 하락종목이 2배가까이 많음', b:'삼하가 오르면 수급이 쏠려서 타섹터가 빠지는 기형적인 장삼하가 망해야 코스피가 건강해진다얼른 창신메모리가 커서 삼하 망하게해줘라코스피가 3천으로 꼬라박아야코스피가 건강해진다', ag:2, dis:2, when:"12.04 10:45", src:'네이버', url:"https://finance.naver.com/item/board_read.naver?code=302440&nid=433359856" },
+      { s:"neg", t:'주가 넘 하네', b:'몇년째 바닥ㅠ', ag:1, dis:0, when:"12.04 10:28", src:'네이버', url:"https://finance.naver.com/item/board_read.naver?code=302440&nid=433357982" },
+      { s:"neg", t:'얘네들은 내가 3만원깬다는말이', b:'장난인줄 알았나보네ㅋㅋㅋㅋㅋㅋㅋㅋ미리 다 알려줘도 찬티질만 하더니내가 초짜들이 좋아하는 헤드엔숄더 만들고 3만원깨러 간다고 미리 말해줘도~~우리 공매도 최종 목표가는 5700원이다이것도 한 수없이 말해준듯알아서 잘 피해라잉', ag:2, dis:1, when:"12.04 10:13", src:'네이버', url:"https://finance.naver.com/item/board_read.naver?code=302440&nid=433356302" },
       { s:"neg", t:'매수물량 받쳐놓고', b:'밑으로 매도치는 넘들 주가조작으로 수사하라', ag:2, dis:0, when:"12.04 09:21", src:'네이버', url:"https://finance.naver.com/item/board_read.naver?code=302440&nid=433348620" },
       { s:"neg", t:'5거래일째 하락 중~~', b:'제발 삼바나 셀트에 합병 해라~~안되면 상폐시켜라~~만성 적자 기업을 왜 살려두냐~~또 증자해서 개미들 피 빨아 먹을려고~~상장 추진한 증권사는 대오각성해라~~', ag:1, dis:0, when:"12.04 09:06", src:'네이버', url:"https://finance.naver.com/item/board_read.naver?code=302440&nid=433346118" },
       { s:"neu", t:'바이오팜이 삼바 잡는다', b:'최태원 SK그룹 회장의 장녀인 최윤정 부사장이 그룹의 최고 협의 기구인 수펙스추구협의회에 합류하며 경영 전면에 나섰습니다.', ag:1, dis:0, when:"12.04 07:47", src:'네이버', url:"https://finance.naver.com/item/board_read.naver?code=302440&nid=433340882" },
       { s:"neg", t:'일주일째 반도치 폭등 = 바사떡락', b:'어제 미국 반도치 폭등오늘 바사떡락확정', ag:2, dis:0, when:"12.04 07:39", src:'네이버', url:"https://finance.naver.com/item/board_read.naver?code=302440&nid=433340697" },
       { s:"neu", t:'ㅆㄹㄱㅎㅅ', b:'ㅆㄹㄱㅎㅅ', ag:0, dis:0, when:"12.03 22:02", src:'네이버', url:"https://finance.naver.com/item/board_read.naver?code=302440&nid=433329899" },
-      { s:"neg", t:'몇원에들매달려 잇나요', b:'난너무오래돼서동화줄이낡아서곳큰어질것만갇네요~대롱대롱푸하하하 ㅋㅋㅋ 아 꼬라지가', ag:1, dis:0, when:"12.03 18:58", src:'네이버', url:"https://finance.naver.com/item/board_read.naver?code=302440&nid=433324152" },
+      { s:"neg", t:'몇원에들매달려 잇나요', b:'난너무오래돼서동화줄이낡아서곳큰어질것만갇네요~대롱대롱푸하하하 ㅋㅋㅋ 아 꼬라지가', ag:1, dis:1, when:"12.03 18:58", src:'네이버', url:"https://finance.naver.com/item/board_read.naver?code=302440&nid=433324152" },
       { s:"neg", t:'바이오 사이언스 같은 소리하네', b:'세계 바이오 약품들제대로 된게 없다화학약을 바이오로 포장한 맹독 수준맹독도 잘다스리면 명약이 되지만바이오라는 포장을 하면 ㅡ짜가 수쥔이된다', ag:1, dis:0, when:"12.03 17:14", src:'네이버', url:"https://finance.naver.com/item/board_read.naver?code=302440&nid=433320328" },
       { s:"neg", t:'쓰레기 언제 십만원 가냐,', b:'회사는 머하는 가?', ag:3, dis:1, when:"12.03 15:32", src:'네이버', url:"https://finance.naver.com/item/board_read.naver?code=302440&nid=433314609" },
       { s:"neu", t:'매집을 싹다 끌어모우는게', b:'심상치않네', ag:2, dis:6, when:"12.03 14:14", src:'네이버', url:"https://finance.naver.com/item/board_read.naver?code=302440&nid=433307471" },
-      { s:"neg", t:'나가라는 안재용은 안나가고 왠 부사장들 승진 소식만 있냐???', b:'회사 말아먹으려고 작정했네없는 돈에 인건비만 더 나가겠네젤 큰 걸림돌 사장아제발 네 발로 나가라', ag:10, dis:0, when:"12.03 13:54", src:'네이버', url:"https://finance.naver.com/item/board_read.naver?code=302440&nid=433305656" },
-      { s:"neg", t:'비젼없는 바사', b:'한심한 회사', ag:11, dis:2, when:"12.03 10:53", src:'네이버', url:"https://finance.naver.com/item/board_read.naver?code=302440&nid=433289357" },
-      { s:"neg", t:'태원이가 포기한 기업~~', b:'첫 상장후~~단물만 쪽쪽 빨아 먹고~~인수기업만 찾는 모양~~빈껍데기 뿐인가봐~~~', ag:15, dis:1, when:"12.03 09:26", src:'네이버', url:"https://finance.naver.com/item/board_read.naver?code=302440&nid=433279509" },
-      { s:"neg", t:'대한민국 망해라 나만 죽기 싫다', b:'다 죽자 왜ㅜ사냐', ag:7, dis:3, when:"12.03 09:20", src:'네이버', url:"https://finance.naver.com/item/board_read.naver?code=302440&nid=433278625" },
     ],
   };
   // ---------- 종토방 인라인 탭 ----------
@@ -1267,7 +1208,6 @@
   const boardCard = document.querySelector('[aria-label="종토방 여론"]');
   const goBoard = ()=> boardCard.scrollIntoView({behavior:'smooth', block:'start'});
   document.querySelectorAll('[data-open-board]').forEach(el=>el.addEventListener('click', goBoard));
-
   // ---------- tooltip ----------
   const tip = document.getElementById('tip');
   const sparkMap = {}; cos.forEach(c=>{ if(c.spark) sparkMap[c.key]={p:c.spark, d:c.sparkDates||[], name:c.name, fmt:v=>v.toLocaleString('ko-KR')+'원'}; });
@@ -1311,4 +1251,3 @@
   }
 })();
 </script>
-
