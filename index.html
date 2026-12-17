@@ -911,7 +911,7 @@
       bposts.innerHTML = all.map(p=>postHTML(p,p.co,true)).join('');
     } else {
       const b = board.find(x=>x.n===co);
-      bsum.innerHTML = `<div style="display:flex;justify-content:space-between;font-size:12px;margin-bottom:4px"><span style="color:var(--ink-2)">최신 ${b.cnt}건(글을 읽고 분류) · 최다 공감: <b>${b.top}</b></span><a href="https://finance.naver.com/item/board.naver?code=${codes[co]}" target="_blank" rel="noopener" style="font-weight:600;white-space:nowrap">네이버 원문 ↗</a></div>${sentBar(b)}<div class="kw" style="margin-top:6px">${b.kw.map(k=>`<span>#${k}</span>`).join('')}</div>`;
+      bsum.innerHTML = `<div style="display:flex;justify-content:space-between;font-size:12px;margin-bottom:4px"><span style="color:var(--ink-2)">최신 ${b.cnt}건(글을 읽고 분류) · 최다 공감: <b>${b.top}</b></span><a href="https://finance.naver.com/item/board.naver?code=${codes[co]}" target="_blank" rel="noopener" style="font-weight:600;white-space:nowrap">네이버 원문 ↗</a></div>${sentBar(b)}`;
       bposts.innerHTML = posts[co].map(p=>postHTML(p,co,false)).join('');
     }
   }
